@@ -1,0 +1,1 @@
+Decisiones tomadas a lo largo del proyecto
